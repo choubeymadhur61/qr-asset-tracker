@@ -1,0 +1,4 @@
+node_modules/
+backend/assets.xlsx
+.env
+dist/
